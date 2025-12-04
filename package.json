@@ -1,0 +1,25 @@
+{
+  "name": "mrn-sample",
+  "version": "1.0.0",
+  "main": "Demo.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon expressDemo.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/renuka-bhamidipati/mrn-sample.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/renuka-bhamidipati/mrn-sample/issues"
+  },
+  "homepage": "https://github.com/renuka-bhamidipati/mrn-sample#readme",
+  "keywords": [],
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  }
+}
